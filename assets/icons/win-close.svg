@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="12" height="12" viewBox="0 0 12 12">
+  <title>win-close</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <line x1="2" y1="2" x2="10" y2="10" fill="none" stroke="#a3a3a3" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="10" y1="2" x2="2" y2="10" fill="none" stroke="#a3a3a3" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

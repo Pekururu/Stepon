@@ -1,0 +1,20 @@
+# Build artifacts & packaging outputs
+/target/
+/dist/
+/shots/
+
+# Never commit private keys, live server configs, or runtime state!
+*.biprivatekey
+*.bikey
+*.key
+*.pub
+config.toml
+state.json
+window_state.json
+.stepon*.lock
+*.log
+*.rpt
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db

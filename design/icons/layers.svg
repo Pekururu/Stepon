@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+  <title>layers</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <polygon points="8,1.8 14.2,5 8,8.2 1.8,5" fill="none" stroke="#abb5b5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="1.8,8 8,11.2 14.2,8" fill="none" stroke="#abb5b5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="1.8,11 8,14.2 14.2,11" fill="none" stroke="#abb5b5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

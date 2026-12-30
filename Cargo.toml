@@ -1,0 +1,75 @@
+[package]
+name = "stepon"
+version = "0.1.0"
+description = "Builds, signs, publishes and manages Arma 3 modsets and servers — companion to Stepoff"
+edition = "2024"
+license = "AGPL-3.0-only"
+
+[dependencies]
+blake3 = "1.8"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+ed25519-dalek = { version = "3.0", features = ["rand_core"] }
+egui_extras = { version = "0.32", features = ["svg"] }
+fastcdc = "5.0"
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+fs2 = "0.4"
+getrandom = "0.4"
+num-bigint = "0.4"
+reflink-copy = "0.1"
+rfd = "0.15.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha1 = "0.10"
+sha2 = "0.11"
+toml = "0.9"
+walkdir = "2"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+eframe = { version = "0.32", default-features = false, features = ["accesskit", "glow", "wayland", "x11"] }
+winit = { version = "0.30", default-features = false, features = ["wayland-dlopen"] }
+
+[target.'cfg(not(target_os = "linux"))'.dependencies]
+eframe = { version = "0.32", default-features = false, features = ["accesskit", "wgpu"] }
+wgpu = { version = "25", default-features = false, features = ["dx12", "vulkan", "gles", "wgsl"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Console", "Win32_System_Threading"] }
+
+[build-dependencies]
+winresource = "0.1"
+
+[dev-dependencies]
+egui_kittest = { version = "0.32", features = ["wgpu", "eframe"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+tempfile = "3"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = "symbols"
+
+# Keep hashing, chunking, compression, and signing at full speed while optimizing UI for size.
+[profile.release.package.blake3]
+opt-level = 3
+
+[profile.release.package.fastcdc]
+opt-level = 3
+
+[profile.release.package.sha1]
+opt-level = 3
+
+[profile.release.package.sha2]
+opt-level = 3
+
+[profile.release.package.ed25519-dalek]
+opt-level = 3
+
+[profile.release.package.num-bigint]
+opt-level = 3
+
+[profile.release.package.flate2]
+opt-level = 3
+
+[profile.release.package.miniz_oxide]
+opt-level = 3

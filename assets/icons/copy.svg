@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <title>copy</title>
+  <rect x="6" y="6" width="7" height="7" fill="none" stroke="#a3a3a3" stroke-width="1.5" stroke-linejoin="round"/>
+  <polyline points="10,3 3,3 3,10" fill="none" stroke="#a3a3a3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

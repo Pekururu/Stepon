@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+  <title>warning</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <polygon points="8,2 14.6,13.6 1.4,13.6" fill="none" stroke="#abb5b5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="8" y1="6.4" x2="8" y2="9.6" fill="none" stroke="#abb5b5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="8" cy="11.6" r="0.8" fill="#abb5b5"/>
+  </g>
+</svg>
