@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 # Rebuild the desktop, window, toolbar and Windows icons from VectorCraft.
 set -euo pipefail
+# The Windows installer does not add VectorCraft to PATH.
+PATH="$PATH:/c/Program Files/ArtCraft/VectorCraft"
 cd "$(dirname "$0")/../.."
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
